@@ -1,5 +1,7 @@
 # Uğurcan Uğur — Clinical Neurology Portfolio
 
+Güncel bakım ve düzenleme başlangıç noktası: [PROJECT_HANDOFF.md](PROJECT_HANDOFF.md). Bu statik arşiv ile yan klasördeki NeuroEDX uygulaması ayrı yayın katmanlarıdır.
+
 Bu depo, Uğurcan Uğur'un halka açık nöroloji eğitim materyallerinin kalıcı ve sürümlü arşividir. Etkileşimli HTML sunumları, medikal animasyonları, gerekli görselleri ve videoları içerir.
 
 ## Canlı adresler
